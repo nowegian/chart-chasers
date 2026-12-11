@@ -1,6 +1,6 @@
 {
-  "name": "Chart Chasers",
-  "short_name": "Chart Chasers",
+  "name": "Stock Scoop",
+  "short_name": "Stock Scoop",
   "description": "A stock-market trading game: climb from junior trader to partner. Play money only.",
   "start_url": "./",
   "scope": "./",
